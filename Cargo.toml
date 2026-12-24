@@ -1,0 +1,12 @@
+[package]
+name = "ledger_sys"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde = {version = "1.0.230" ,features = ["derive", "serde_derive"]}
+serde_json = "1.0"
+uuid = { version = "1.30.0", features = ["v7", "serde"] }
+
+[dev-dependencies]
+proptest = "1.12.0"

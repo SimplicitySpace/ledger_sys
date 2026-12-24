@@ -1,0 +1,11 @@
+- Expect *_servcie writing to the ledger send json_data
+- we parse that, then contruct an Event (Deposit, Transfer e.t.c)
+- Based on Event, we build a Transaction 
+- Transaction is then sent to Ledger.
+
+
+Next steps
+
+Input validation is still shaky.
+General Logic correctness(fees, tests, e.tc) need improvements
+more events (refunds, complicated fee structures)
